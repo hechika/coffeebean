@@ -226,6 +226,24 @@
           "결제 WebView Scheme 오류 수정",
           "기타 crash fix"
         ]
+      },
+      {
+        "version": "2.0.78",
+        "buildNumber": 2,
+        "releasedAt": "2026-12-01",
+        "downloadUrl": "https://github.com/hechika/coffeebean/releases/download/android-dev-2.0.78-build.2/app-dev-rel-2.0.78.apk",
+        "notes": [
+          "대화면(폴드8등) 바코드 고정 사이즈 처리",
+          "Andoir15주터 적욛되는 Edge to Edge 적용",
+          "카카오 liv v2-all제거 (Lib에 포함된 CertServiceHandlerActivity 오류발생-앱에서는 사용하지 않음)",
+          "결제웹뷰 수정(2,3 depth에서 간편결제 호출 등에 대한 Scheme 처리 추가) 예:하나Pay > Kakao Pay > 결제하기",
+          "BitpamFactory.decodeResource() 사용에 따른 메모르 이슈 대응",
+          "MainActivity Lifecycle 관리 수정",
+          "MainActivvity Navi Host NPE 발생 수정",
+          "Dialog류 Activity, Fragment lifecycle 검사로직 추가",
+          "Fragment가 초기화 되지 않은 상태에서 Context Object 참조 에러 수정",
+          "자동결제 선택금액과 결제금액 일치하도록 수정"
+        ]
       }
     ],
     "stg": [
