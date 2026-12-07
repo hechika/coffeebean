@@ -157,6 +157,15 @@
           "오로라 멤버스 5기 대응 UI 수정",
           "PG 결제 화면에서 카드/은행 앱 실행 실패 시 앱스토어 이동 로직 추가"
         ]
+      },
+      {
+        "version": "2.0.72",
+        "buildNumber": 1,
+        "releasedAt": "2026-12-07",
+        "downloadUrl": "itms-services://?action=download-manifest&url=https://hechika.github.io/coffeebean/manifests/ios/hist/manifest_stg_2.0.72_build_1.plist",
+        "notes": [
+          "상품 상세 > 선택한 온도에 맞게 메뉴 사이즈 목록 표시"
+        ]
       }
     ]
   },
