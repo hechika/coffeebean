@@ -186,6 +186,16 @@
           "푸시토큰 갱신 API 연동",
           "Firebase Analytics 이벤트 로깅 추가"
         ]
+      },
+      {
+        "version": "2.0.72",
+        "buildNumber": 3,
+        "releasedAt": "2026-12-08",
+        "downloadUrl": "itms-services://?action=download-manifest&url=https://hechika.github.io/coffeebean/manifests/ios/hist/manifest_stg_2.0.72_build_3.plist",
+        "notes": [
+          "푸시토큰 갱신 API 연동",
+          "Firebase Analytics 이벤트 로깅 추가"
+        ]
       }
     ]
   },
